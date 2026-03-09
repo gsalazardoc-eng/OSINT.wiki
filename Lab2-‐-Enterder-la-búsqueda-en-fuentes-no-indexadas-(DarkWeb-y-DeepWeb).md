@@ -106,7 +106,7 @@ Flujo del laboratorio:
 
 Descargar:
 
-[https://www.virtualbox.org/](https://www.virtualbox.org)
+[VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
 Instalar también:
 
