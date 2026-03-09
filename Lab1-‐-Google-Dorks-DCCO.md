@@ -3,7 +3,7 @@ A continuación se presenta un **laboratorio práctico de OSINT (45 minutos)** d
 El laboratorio se plantea desde un enfoque **educativo y de análisis de exposición digital**, no de explotación.
 
 Genere un PDF de nombre: Lab1-Dorks-ApellidoNombre y súbalo a este repo como evidencia de su trabajo (actividad calificable):
-**Link repo:**
+**Link repo:**[Lab1](https://www.dropbox.com/scl/fo/11qod7sm5w5gzmsn48kvt/AImfIELoyrBbCyCc9KEMtqg?rlkey=soud90x9cgkcp98azi3i5o0rw&st=6yekh24v&dl=0) 
 
 
 ---
