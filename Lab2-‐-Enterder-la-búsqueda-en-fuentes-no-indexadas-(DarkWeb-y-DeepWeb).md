@@ -4,7 +4,7 @@ El laboratorio tiene un enfoque **académico, técnico y controlado**, orientado
 El ejercicio **no busca explorar contenido ilegal**, sino **entender la arquitectura, herramientas y metodología de investigación OSINT en redes anónimas**.
 
 Genere un PDF de nombre: Lab2-DeepWeb-ApellidoNombre y súbalo a este repo como evidencia de su trabajo (actividad calificable):
-**Link repo:**
+**Link repo:** [Lab2](https://www.dropbox.com/scl/fo/79vfjw6yh9mq2o0yogia0/ABY4jnM7ydhB6RQPqnMm-bA?rlkey=b7bkvipye31bs9gf9g2r6xh39&st=wellmb3n&dl=0)
 
 
 ---
