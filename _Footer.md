@@ -1,1 +1,1 @@
-Dr. Gustavo Salazar
+Dr. Gustavo Salazar - Universidad de las Fuerzas Armadas ESPE - 2026
