@@ -4,6 +4,7 @@ El laboratorio se plantea desde un enfoque **educativo y de análisis de exposic
 
 Genere un PDF de nombre: Lab1-Dorks-ApellidoNombre y súbalo a este repo como evidencia de su trabajo (actividad calificable):
 **Link repo:** [Lab1](https://www.dropbox.com/scl/fo/11qod7sm5w5gzmsn48kvt/AImfIELoyrBbCyCc9KEMtqg?rlkey=soud90x9cgkcp98azi3i5o0rw&st=6yekh24v&dl=0) 
+                [Lab1-Lec](https://www.dropbox.com/scl/fo/11qod7sm5w5gzmsn48kvt/AImfIELoyrBbCyCc9KEMtqg?rlkey=yfwwksiqtaidylwfe77wfy6ev&st=6yekh24v&dl=0)
 
 
 ---
