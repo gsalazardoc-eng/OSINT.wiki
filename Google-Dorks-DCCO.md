@@ -102,6 +102,7 @@ Preguntas:
 
 * ¿Qué tipo de presentaciones aparecen?
 * ¿Se identifican docentes o grupos de investigación?
+* ¿Cómo se buscaría documentos de extensión doc, docx y xls? Indique los documentos más relevantes que haya encontrado
 
 ---
 
@@ -118,7 +119,7 @@ site:espe.edu.ec intitle:"index of" "backup"
 ```
 
 ```
-site:espe.edu.ec inurl:login
+site:espe.edu.ec intitle:login
 ```
 
 ```
@@ -160,7 +161,9 @@ Acceder a:
 
 [https://www.shodan.io/](https://www.shodan.io)
 
-Buscar:
+Crear cuenta Shodan académica (usar correo terminado .edu.ec)
+
+En Buscar (search) poner:
 
 ```
 espe.edu.ec
@@ -199,6 +202,20 @@ org:"Universidad de las Fuerzas Armadas"
 hostname:espe.edu.ec country:EC
 ```
 
+### Shodan es un motor de búsqueda muy intrusivo, por ejemplo, puede ver cámaras IP sin seguridad (pruébelo solo por motivos de ciberseguridad)
+
+```
+title:"IP Camera"
+```
+
+```
+port:554 has_screenshot:true
+```
+
+```
+product:"GoAhead-Webs"
+```
+
 Objetivo:
 
 Comprender cómo **una institución puede ser visible desde Internet**.
@@ -235,6 +252,10 @@ Buscar:
 
 ```
 site:linkedin.com "@espe.edu.ec"
+```
+
+```
+site:github.com universidad de las fuerzas armadas ESPE
 ```
 
 o
