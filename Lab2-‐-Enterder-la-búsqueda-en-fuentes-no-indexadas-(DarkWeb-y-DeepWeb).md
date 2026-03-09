@@ -118,7 +118,7 @@ VirtualBox Extension Pack
 
 ## 4.2 Crear máquina virtual Kali Linux
 
-Descargar Kali:
+Descargar Kali (Virtual Machine - VirtualBox):
 
 [https://www.kali.org/get-kali/](https://www.kali.org/get-kali/)
 
