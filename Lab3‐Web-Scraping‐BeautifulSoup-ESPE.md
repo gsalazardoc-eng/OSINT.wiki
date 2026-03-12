@@ -31,23 +31,29 @@ soup = BeautifulSoup(response.text, "html.parser")
 
 print(soup.title.text)
 </code></pre><hr><h2>Resultado esperado</h2><pre><code>Universidad de las Fuerzas Armadas ESPE
-</code></pre><p>Esto confirma que el parser funciona correctamente.</p><hr><h1>8. Extracción de enlaces institucionales</h1><p>Los enlaces (<code inline="">a</code>) suelen contener información relevante.</p><p>Ejecutar:</p><pre><code class="language-python">import requests
+</code></pre><p>Esto confirma que el parser funciona correctamente.</p><hr><h1>8. Extracción de enlaces institucionales</h1><p>Los enlaces (<code inline="">a</code>) suelen contener información relevante.</p><p>Ejecutar:</p><pre><code class="language-python">
+
+import requests
 from bs4 import BeautifulSoup
 
 url = "https://www.espe.edu.ec"
 
-response = requests.get(url)
+headers = {
+    "User-Agent": "Mozilla/5.0"
+}
+
+response = requests.get(url, headers=headers)
 
 soup = BeautifulSoup(response.text, "html.parser")
 
-links = soup.find_all("a")
-
-for link in links:
+for link in soup.select("a[href]"):
+    
     href = link.get("href")
-    text = link.text.strip()
+    text = link.get_text(strip=True)
 
-    if href:
+    if text:
         print(text, "→", href)
+
 </code></pre><hr><h2>Resultado</h2><pre><code>Admisiones → /admisiones
 Investigación → /investigacion
 Noticias → /noticias
