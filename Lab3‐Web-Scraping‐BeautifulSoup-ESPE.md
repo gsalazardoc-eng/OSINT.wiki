@@ -31,7 +31,7 @@ soup = BeautifulSoup(response.text, "html.parser")
 
 print(soup.title.text)
 </code></pre><hr><h2>Resultado esperado</h2><pre><code>Universidad de las Fuerzas Armadas ESPE
-</code></pre><p>Esto confirma que el parser funciona correctamente.</p><hr><h1>8. Extracción de enlaces institucionales</h1><p>Los enlaces (<code inline="">a</code>) suelen contener información relevante.</p><p>Ejecutar:</p><pre><code class="language-python">import requests
+</code></pre><p>Esto confirma que el parser funciona correctamente.</p><hr><h1>8. Extracción de enlaces institucionales</h1><p>Los enlaces (<code inline="">a</code>) suelen contener información relevante.</p><p>Ejecuta en Terminal de Kali y Google Colab, es posible el scraper reaccione diferente:</p><pre><code class="language-python">import requests
 from bs4 import BeautifulSoup
 
 url = "https://www.espe.edu.ec"
